@@ -1,0 +1,1 @@
+Dieses GitHub-Repository wird für die Entwicklung der Hardware-Clients genutzt.
