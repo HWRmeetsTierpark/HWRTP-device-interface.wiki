@@ -3,6 +3,7 @@ Das Script muss parallel zum **Python_Client.py** Script laufen, also in einem w
 
 ### Aufbau
 
+![Schaltplan](https://github.com/HWRmeetsTierpark/HWRTP-device-interface/blob/master/Images/RasperryPi_LED_BUTTON_Steckplatine.png)
 
 Pin 04 - 5V
 Pin 06 - Ground
