@@ -1,5 +1,5 @@
 ## Allgemeine Informationen:
-Versorgungsspannung: 5v
+Versorgungsspannung: 5V
 
 Fingerprint imaging time: 1,0s
 
